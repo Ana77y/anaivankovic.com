@@ -43,3 +43,7 @@ Checkout:
 3. Vertel waar jij mee aan de slag wilt gaan bij het maken van jouw eigen digital garden (let op: dit zijn jouw eerste ideeën, dit kan en mag veranderen in de loop van het programma.
    Ik wil vooral een hele professionele portofolio website maken, waar je duidelijk ziet wie ik ben en wat ik kan maken, dus ik verkoop mezelf.
    Ik wil mij focusen op mijn codenskills verbeteren.
+
+   20 november
+   Vandaag tijdens de les heb ik mijn presentatie laten zien aan Justus, hij raad mij aan om de kleur practicum online te maken aangezien ik een duidelijke gradient wil toepassen in mijn site.
+   Ook hebben we onze schetsen laten zien aan medestudenten, die vonden het wel een slimme zet dat ik meteen me portofolio maak.
