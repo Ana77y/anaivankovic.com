@@ -7,9 +7,10 @@
   font-family: "Poppins", sans-serif;
 }
 :root {
-  --bg-color: #080808 --second-bg-color: #131313;
+  --bg-color: #080808;
   --text-color: white;
   --main-color: #ff5722;
+  --light-color: #fbdd89;
 }
 html {
   font-size: 62.5%;
@@ -36,7 +37,7 @@ body {
 }
 
 #menu-icon {
-  font-size: 3.5rem;
+  font-size: 3rem;
   color: var(--main-color);
   display: none;
 }
@@ -97,11 +98,12 @@ section {
   flex-direction: column;
   align-items: flex-end;
   text-align: right;
+  padding: 4em 15%;
 }
 .home-content h1 {
   font-size: 8rem;
   font-weight: 700;
-  margin-top: 1.5rem;
+  margin-top: 10rem;
   line-height: 1;
 }
 .home-content h3 {
@@ -113,15 +115,16 @@ section {
   font-weight: 500;
   line-height: 1.8;
 }
-.home-image img {
-  width: 32vw;
-  border-radius: 50%;
-  box-shadow: 0 0 25px var(--main-color);
+.home-img img {
+  margin-top: 12rem;
+  width: 100%;
+  border-radius: 0%;
+  object-fit: cover;
   transition: 0.4s ease-in-out;
 }
-.home-image img:hover {
+.home-img img:hover {
   box-shadow:
-    0 0 25px var(--main-color),
+    0 0 25px var(--light-color),
     0 0 50px var(--main-color),
     0 0 100px var(--main-color);
 }
