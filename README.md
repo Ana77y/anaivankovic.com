@@ -47,3 +47,7 @@ Checkout:
    20 november
    Vandaag tijdens de les heb ik mijn presentatie laten zien aan Justus, hij raad mij aan om de kleur practicum online te maken aangezien ik een duidelijke gradient wil toepassen in mijn site.
    Ook hebben we onze schetsen laten zien aan medestudenten, die vonden het wel een slimme zet dat ik meteen me portofolio maak.
+
+   25 november op een woensdag
+   Heb ik feedback van Nicky gekregen.
+   Hij adviseerde mij om de afbeelding in de background te zetten waardoor ik tekst erover heem kan zetten.
