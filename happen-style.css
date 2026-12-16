@@ -22,7 +22,7 @@ body {
   font-family: "Seraphs";
   font-weight: var(--wght);
   font-variation-settings: "SRFS" var(--SRFS);
-  background: linear-gradient(to right, rgb(126, 179, 243), white);
+  /* background: linear-gradient(to right, rgb(126, 179, 243), white); */
 }
 
 .article {
@@ -81,6 +81,14 @@ body {
   font-size: 20em;
   writing-mode: vertical-rl;
   font-feature-settings: "tnum";
+}
+
+body {
+  main {
+    a {
+      color: pink;
+    }
+  }
 }
 @keyframes appear {
   from {
