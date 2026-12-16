@@ -1,0 +1,100 @@
+/* MARK: fonts */
+@font-face {
+  font-family: "Seraphs";
+  src: url("font/SeraphsVF.woff2") format("woff2"); /* Modern Browsers */
+}
+html {
+  --scale--2: 0.694em;
+  --scale--1: 0.833em;
+  --scale-0: 1em;
+  --scale-1: 1.2em;
+  --scale-2: 1.44em;
+  --scale-3: 1.728em;
+  --scale-4: 2.074em;
+  --scale-5: 2.488em;
+  --scale-6: 2.986em;
+
+  --wght: 500;
+  --SRFS: 50;
+}
+/* MARK: items */
+body {
+  font-family: "Seraphs";
+  font-weight: var(--wght);
+  font-variation-settings: "SRFS" var(--SRFS);
+  background: linear-gradient(to right, rgb(126, 179, 243), white);
+}
+
+.article {
+  display: grid;
+  gap: var(--scale--1);
+  grid-template-columns: repeat(24, 1fr);
+}
+.title {
+  text-align: center;
+}
+.running {
+  color: black;
+  font-size: 7em;
+  transition: rotate;
+}
+.noise {
+  color: rgb(117, 117, 121);
+  font-size: 7em;
+  animation: appear 3s ease-in-out infinite alternate;
+}
+.takeoff {
+  display: inline-block;
+  transform: rotate(-30deg);
+  color: rgb(247, 245, 245);
+  font-size: 7em;
+}
+
+.story {
+  font-size: 0.2em;
+  font-weight: 400;
+}
+.sorry {
+  font-size: 20em;
+  font-weight: 1000;
+  width: min-content;
+  word-spacing: -0.1em;
+  animation: appear 1s ease-in-out infinite alternate;
+}
+.scare {
+  font-size: 4em;
+}
+
+.link {
+  grid-column: 1 / span 7;
+  text-align: left;
+}
+.center {
+  grid-column: 8 / span 9;
+  text-align: center;
+}
+.rechts {
+  grid-column: 6 / span 17;
+  text-align: right;
+}
+.loud {
+  font-size: 20em;
+  writing-mode: vertical-rl;
+  font-feature-settings: "tnum";
+}
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: scale(0.2);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sorry {
+    animation: none;
+  }
+}
