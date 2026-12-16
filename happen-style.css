@@ -38,11 +38,12 @@ body {
 .running {
   color: black;
   font-size: 7em;
+  animation: --font-weight-ani 3s ease-in-out infinite alternate;
 }
 .noise {
   color: rgb(117, 117, 121);
   font-size: 7em;
-  animation: appear 3s ease-in-out infinite alternate;
+  animation: --bigger 5s ease-in-out infinite alternate;
 }
 .takeoff {
   display: inline-block;
@@ -54,13 +55,14 @@ body {
 .story {
   font-size: 0.2em;
   font-weight: 400;
+  animation: --font-weight-ani 3s ease-in-out infinite alternate;
 }
 .sorry {
   font-size: 20em;
   font-weight: 1000;
   width: min-content;
   word-spacing: -0.1em;
-  animation: appear 30s ease-in-out infinite alternate;
+  animation: --bigger 5s ease-in-out infinite alternate;
 }
 .scare {
   font-size: 4em;
@@ -82,6 +84,7 @@ body {
   font-size: 20em;
   writing-mode: vertical-rl;
   font-feature-settings: "tnum";
+  animation: --bigger 5s ease-in-out infinite alternate;
 }
 
 body {
@@ -105,5 +108,25 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .sorry {
     animation: none;
+  }
+}
+@keyframes --font-weight-ani {
+  0% {
+    font-variation-settings:
+      "wght" 100,
+      "SRFS" 0;
+  }
+  100% {
+    font-variation-settings:
+      "wght" 200,
+      "SRFS" 60;
+  }
+}
+@keyframes --bigger {
+  0% {
+    font-variation-settings: "wght" 100;
+  }
+  100% {
+    font-variation-settings: "wght" 200;
   }
 }
