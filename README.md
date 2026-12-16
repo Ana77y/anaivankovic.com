@@ -71,3 +71,14 @@ Checkout:
    25 november op een woensdag
    Heb ik feedback van Nicky gekregen.
    Hij adviseerde mij om de afbeelding in de background te zetten waardoor ik tekst erover heem kan zetten.
+
+   11 December
+   <img src="Zelfevaluatie.heic"alt="Zelfevaluatie" />
+   Mijn feedback was dat ik:
+
+   16 December
+   <img src="NOTES.heic" alt="Notities die ik tijdens de les heb gemaakt." />
+   <img src="Typografie notes.heic"/>
+   IK heb vandaag Diederik feedback gevraagd over mijn typografie songtekst opdracht,
+   Hij had mij aangeraden om het lettertype erin te zetten de verschil tussen grote en kleine woorden kleiner te maken. Maar ook de animatie van I'm sorry uit te zetten en
+   natuurlijk de animatie van de typografie de width en de weight daarmee te spelen.
