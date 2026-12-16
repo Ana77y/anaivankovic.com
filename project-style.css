@@ -1,12 +1,16 @@
-main {
+* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
   text-decoration: none;
-  scroll-behavior: smooth;
-  font-family: "Poppins", sans-serif;
 }
 html {
   font-size: 62.5%;
+  scroll-behavior: smooth;
   overflow-x: hidden;
+}
+body {
+  font-family: "poppins", sans-serif;
+  background: black;
+  color: white;
 }
