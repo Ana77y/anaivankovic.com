@@ -1,7 +1,7 @@
 /* MARK: fonts */
 @font-face {
   font-family: "Seraphs";
-  src: url("font/SeraphsVF.woff2") format("woff2"); /* Modern Browsers */
+  src: url(SeraphsVF.woff2) format("woff2"); /* Modern Browsers */
 }
 html {
   --scale--2: 0.694em;
@@ -21,7 +21,9 @@ html {
 body {
   font-family: "Seraphs";
   font-weight: var(--wght);
-  font-variation-settings: "SRFS" var(--SRFS);
+  font-variation-settings:
+    "wght" 100,
+    "SRFS" 0;
   /* background: linear-gradient(to right, rgb(126, 179, 243), white); */
 }
 
@@ -36,7 +38,6 @@ body {
 .running {
   color: black;
   font-size: 7em;
-  transition: rotate;
 }
 .noise {
   color: rgb(117, 117, 121);
@@ -59,7 +60,7 @@ body {
   font-weight: 1000;
   width: min-content;
   word-spacing: -0.1em;
-  animation: appear 1s ease-in-out infinite alternate;
+  animation: appear 30s ease-in-out infinite alternate;
 }
 .scare {
   font-size: 4em;

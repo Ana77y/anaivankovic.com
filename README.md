@@ -82,3 +82,5 @@ Checkout:
    IK heb vandaag Diederik feedback gevraagd over mijn typografie songtekst opdracht,
    Hij had mij aangeraden om het lettertype erin te zetten de verschil tussen grote en kleine woorden kleiner te maken. Maar ook de animatie van I'm sorry uit te zetten en
    natuurlijk de animatie van de typografie de width en de weight daarmee te spelen.
+
+   Ik ben ook aanwezig geweest bij de practica variable fonts.
