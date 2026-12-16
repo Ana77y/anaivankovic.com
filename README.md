@@ -1,7 +1,19 @@
 # anaivankovic.com
 
-It's a website
 Ana Ivankovic README
+
+Leg uit waar gaat mijn digitaal tuintje over? en waarom heb ik daarvoor gekozen?
+
+-Week 1 Sprint 0: Getting a grip
+-Week 2 Sprint 1: Digital Garden
+-Week 3 Sprint 1: Digital Garden
+-Week 4 Sprint 2: Compliance
+-Week 5 Sprint 2: Compliance
+-Week 6 Sprint 3: De regels & het spel
+-kerstvakantie
+-Week 8 Sprint 3: Afronding
+
+Screenshot: digital garden:
 
 # Model
 
@@ -25,6 +37,14 @@ Voor de meiden dus doelgroep is dan jongen meiden van 16 t/m 30 jaar.
 Aangezien ik toch bezig was met mijn portofolio kan ik net zo goed dat gebruiken als website.
 
 -image aantekeningen
+
+Check out:
+
+- Leg uit wat een source hosting platform is en voor welke jij gekozen hebt.
+  ant: Een source hosting platfomr is een website waar je je code online bewaart, met de hele geschiedenis van alle aanpassingen. Ik heb Github gebruikt.
+
+- Vertel welke domeinnaam jij gekozen hebt en hoe je die hebt gekoppeld aan jouw pagina.
+  ant:
 
 16 november
 Hebben we klassikaal een tekst gelezen en die kort gepresenteerd, wij hadden als groepje de tekst You and Your mind gelezen.
