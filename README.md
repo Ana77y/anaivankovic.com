@@ -84,3 +84,10 @@ Checkout:
    natuurlijk de animatie van de typografie de width en de weight daarmee te spelen.
 
    Ik ben ook aanwezig geweest bij de practica variable fonts.
+
+   18 December
+   Hadden wij een kerstkaart gecodeerd, eigelijk de hele klas behalve ik. Aangezien ik mij schaamde om te vragen waarom als ik de ju5tu5.nl / Typ mee met SVP, met en zonder hoofletters en met www. ervoor heb ik het geprobeert. Ik had graag mee willen doen maar het ging snel en ik schaamde mij om zo'n simpele vraag te stellen terwijl ik het zelf kan, maar blijkbaar kwam ik er zelf niet uit. Wat teleurstellend is voor mezelf.Dus ik heb uiteindelijk Nicky gevraagd, super stom ik had streepjes tussen de letters moeten plaatsen. Komt goed dit doe ik in mijn vrije tijd.
+
+   Feedback typografie
+   Diederik gaf aan dat het al veel beter eruit zag, dus hij raden aan op het woordje noise blurry te maken en licht grijs. Maar ook het woordje sorry als je
+   je het scherm kleiner maakt dan. De ruimte tussen i'm en Sorry kleiner maken.
