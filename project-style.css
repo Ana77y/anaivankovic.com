@@ -15,7 +15,7 @@ body {
   color: white;
 }
 main {
-  max-width: 1100px;
+  max-width: 1000px;
   margin: 0 auto;
   padding: 6rem 2rem;
 }
@@ -26,18 +26,27 @@ h1 {
 
 .grid {
   display: grid;
-  grid-template-columns: repeat (auto-fill, minmax(150px, 1fr));
+  grid-template-columns: repeat(3, 1fr);
   gap: 2rem;
 }
 
 .blok {
   position: relative;
-  display: blok;
+  display: flex;
+  flex: 1;
   aspect-ratio: 1/1;
   border-radius: 12px;
   overflow: hidden;
   text-decoration: none;
   background: grey;
+  flex-direction: row;
+}
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+    max-width: 220px;
+    margin: 0 auto;
+  }
 }
 
 .blok img {
@@ -45,7 +54,7 @@ h1 {
   height: 100%;
   object-fit: cover;
   display: block;
-  transition: transform 0.3s;
+  transition: transform 0.5s;
 }
 .blok span {
   position: absolute;
@@ -63,5 +72,5 @@ h1 {
   transform: scale(1.08);
 }
 .blok:hover {
-  box-shadow: 0 6px 20px rgba(232, 67, 46, 0.5);
+  box-shadow: 5px 10px 20px rgba(247, 120, 2, 0.5);
 }
