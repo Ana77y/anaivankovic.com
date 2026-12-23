@@ -72,5 +72,5 @@ h1 {
   transform: scale(1.08);
 }
 .blok:hover {
-  box-shadow: 5px 10px 20px rgba(247, 120, 2, 0.5);
+  box-shadow: 5px 10px 20px rgba(247, 2, 214, 0.5);
 }
