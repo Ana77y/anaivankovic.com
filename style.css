@@ -159,12 +159,15 @@ article h1 span {
   line-height: 1.8;
 }
 .home-img img {
-  flex: 1;
   margin-top: 6rem;
-  width: 125%;
-  border-radius: 100%;
+  width: 350px;
+  max-width: 100%;
+  aspect-ratio: 4/5;
+  border-radius: 0;
   object-fit: cover;
   transition: 0.4s ease-in-out;
+  position: relative;
+  left: 80px;
 }
 .home-img img:hover {
   box-shadow:
