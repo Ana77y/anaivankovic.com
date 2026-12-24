@@ -172,7 +172,13 @@ article h1 span {
     0 0 50px var(--main-color),
     0 0 100px var(--main-color);
 }
+.social-icons {
+  display: flex;
+  gap: 1.5rem;
+  margin: 2rem 0rem;
+}
 .social-icons a {
+  width: clamp(3rem, 5vw, 4.5 rem);
   display: inline-flex;
   justify-content: center;
   align-items: center;
@@ -184,6 +190,10 @@ article h1 span {
   color: var(--main-color);
   margin: 1.5rem 0.3rem;
   transition: 0.3s ease-in-out;
+}
+.social-icons img {
+  display: block;
+  width: 100%;
 }
 .social-icons a:hover {
   color: var(--text-color);
