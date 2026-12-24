@@ -129,11 +129,11 @@ article h1 span {
 
 .home {
   display: flex;
-  justify-content: flex-end;
+  justify-content: flex-start;
   align-items: center;
   gap: clamp(1.5rem, 3vw, 3rem);
   min-height: 100vh;
-  padding: 10rem 5%;
+  padding: 10rem 5% 10rem clamp(2rem, 50vw - 23rem, 70rem);
 }
 .home-content {
   order: 2;
@@ -176,13 +176,13 @@ article h1 span {
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  font-size: 3em;
+  font-size: clamp(1.4rem, 3vw, 3rem);
   padding: 1em;
   background: transparent;
   border: 2px solid var(--main-color);
   border-radius: 50%;
   color: var(--main-color);
-  margin: 3rem 0.5rem;
+  margin: 1.5rem 0.3rem;
   transition: 0.3s ease-in-out;
 }
 .social-icons a:hover {
@@ -195,35 +195,5 @@ article h1 span {
 @media screen and (max-width: 800px) {
   .navbar a {
     font-size: 1em;
-  }
-
-  .home {
-    flex-direction: column;
-    justify-content: center;
-    gap: 1.5rem;
-  }
-  .home-img {
-    flex: 0 0 25%;
-  }
-  .home-img img {
-    margin-top: 0;
-  }
-  .home-content {
-    flex: 1;
-    min-width: 0;
-  }
-  .home-content h1 {
-    font-size: 2rem;
-    margin-top: 0;
-  }
-  .home-content h3 {
-    font-size: 1.8rem;
-  }
-  .home-content p {
-    font-size: 1.3rem;
-  }
-  .social-icons a {
-    font-size: 1.8rem;
-    margin: 1 rem 0.3rem;
   }
 }
