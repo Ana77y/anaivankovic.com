@@ -178,14 +178,13 @@ article h1 span {
   margin: 2rem 0rem;
 }
 .social-icons a {
-  width: clamp(3rem, 5vw, 4.5 rem);
+  width: clamp(4rem, 6vw, 6rem);
   display: inline-flex;
   justify-content: center;
   align-items: center;
   font-size: clamp(1.4rem, 3vw, 3rem);
-  padding: 1em;
+  padding: -2em;
   background: transparent;
-  border: 2px solid var(--main-color);
   border-radius: 50%;
   color: var(--main-color);
   margin: 1.5rem 0.3rem;
