@@ -20,6 +20,25 @@
       </nav>
 
       <button class="gradient-btn" popovertarget="popup">Contact Form</button>
+      <div id="popup" popover>
+        <h2>Neem contact op</h2>
+        <form action="https://api.web3forms.com/submit" method="POST">
+          <input
+            type="hidden"
+            name="access_key"
+            value="6fce2065-1cfb-4f20-bdc5-fa26c84c4612"
+          />
+          <label for="name">Name</label>
+          <input type="text" name="name" required />
+
+          <label for="email">E-mail</label>
+          <input type="email" name="email" required />
+
+          <label for="message">Message</label>
+          <textarea name="message" required></textarea>
+          <button type="submit">Submit</button>
+        </form>
+      </div>
     </header>
     <article>
       <h1>
