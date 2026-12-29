@@ -33,11 +33,25 @@ body {
   align-items: center;
   z-index: 1000;
 }
-
+#menu-check,
 #menu-icon {
-  font-size: 3rem;
-  color: var(--main-color);
   display: none;
+}
+@media (max-width: 800px) {
+  #menu-check {
+    display: block;
+    position: absolute;
+    opacity: 0;
+  }
+
+  #menu-icon {
+    display: block;
+    color: white;
+    font-size: 32px;
+    cursor: pointer;
+    margin-left: auto;
+    margin-right: 2rem;
+  }
 }
 .logo {
   font-size: 3rem;
@@ -55,6 +69,7 @@ body {
   display: block;
 }
 .navbar {
+  display: block;
   margin-left: auto;
 }
 .navbar a {
@@ -74,6 +89,20 @@ body {
   color: var(--main-color);
   outline: none;
 }
+@media (max-width: 800px) {
+  .navbar {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #111;
+  }
+  #menu-check:checked ~ .navbar {
+    display: block;
+  }
+}
+
 .gradient-btn {
   font-size: 1.8rem;
   padding: 1rem 2rem;
@@ -200,9 +229,11 @@ article h1 span {
   transform: scale(1.2) translateY(-5px);
   box-shadow: 0 0 25px var(--main-color);
 }
-
 @media screen and (max-width: 800px) {
   .navbar a {
-    font-size: 1em;
+    display: block;
+    margin: 0;
+    padding: 16px;
+    font-size: 1.8rem;
   }
 }
