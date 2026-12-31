@@ -20,6 +20,13 @@
 
       <button class="gradient-btn" popovertarget="popup">Contact</button>
       <div id="popup" popover>
+        <button
+          type="button"
+          class="popup-back"
+          onclick="document.getElementById('popup').hidePopover()"
+        >
+          ← Back
+        </button>
         <h2>Contact Form</h2>
         <form action="https://api.web3forms.com/submit" method="POST">
           <input
