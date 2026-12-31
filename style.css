@@ -103,6 +103,7 @@ body {
   margin-left: auto;
 }
 .navbar a {
+  display: inline-block;
   font-size: 1.4rem;
   color: var(--text-color);
   margin-left: auto;
@@ -112,7 +113,6 @@ body {
   border-bottom: 3px solid transparent;
 }
 .navbar a:hover {
-  color: var(--main-color);
   border-bottom: 3px solid var(--main-color);
 }
 .navbar a:focus {
@@ -265,5 +265,28 @@ article h1 span {
     margin: 0;
     padding: 16px;
     font-size: 1.8rem;
+  }
+}
+@media (min-width: 800px) {
+  .navbar a {
+    display: inline-block;
+    overflow: hidden;
+    vertical-align: bottom;
+  }
+  .navbar a span {
+    display: block;
+    position: relative;
+    line-height: 1.5;
+    transition: transform 0.4s ease-in-out;
+  }
+  .navbar a span::after {
+    content: attr(datatext);
+    position: absolute;
+    left: 0;
+    top: 100%;
+    color: var(--main-color);
+  }
+  .navbar a:hover span {
+    transform: translateY(-100%);
   }
 }
